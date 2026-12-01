@@ -36,7 +36,7 @@ Write a caption that fits each platform rather than one text everywhere. Put the
 | Pinterest | 800 | Needs an image or video and `pinterestBoardId`; ask the user for the board. |
 | Discord | 2,000 | Plain text, Markdown works. |
 | Instagram | 2,200 | Needs an image or video. Hashtags at the end. |
-| TikTok | 2,200 | Needs a video, or images (sent as a photo carousel). |
+| TikTok | 2,200 | Needs a video, or images (sent as a photo carousel), and `tiktokPrivacy`: ask the user who can see it, never pick for them. Or `tiktokDrafts: true` to send it to their TikTok drafts. |
 | LinkedIn | 3,000 | First two lines carry it; line breaks help. |
 | YouTube | 5,000 | Needs a video. The first line becomes the title (100 characters max). |
 | Facebook | 63,206 | |
