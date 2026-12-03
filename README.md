@@ -28,6 +28,11 @@ Then run `/mcp`, pick `plugin:postrippl:postrippl` and sign in. Try:
 
 Install **Postrippl** from the Cursor Marketplace (Customize in the sidebar, then Plugins). Sign in when Cursor asks to connect the `postrippl` MCP server. Run the skill with `/schedule`, or just ask.
 
+## Rakazo and Kimi
+
+- **Rakazo**: the plugin files are in [`rakazo/`](rakazo). Add it from the Rakazo plugin marketplace, or add `https://postrippl.com/api/mcp` as an MCP server under Integrations and choose **Sign in**.
+- **Kimi Code**: `kimi.plugin.json` at the repository root installs the MCP server and the `schedule` skill.
+
 ## Without the plugin
 
 Any MCP client can connect to `https://postrippl.com/api/mcp` directly. Setup guides: [Claude Code](https://postrippl.com/guides/claude-code), [Cursor](https://postrippl.com/guides/cursor), [Claude](https://postrippl.com/guides/claude), [ChatGPT](https://postrippl.com/guides/chatgpt).
