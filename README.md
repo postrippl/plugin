@@ -1,4 +1,4 @@
-# Postrippl for Claude Code and Cursor
+# Postrippl for Claude Code and Grok Build
 
 [![Postrippl MCP connector](https://glama.ai/mcp/connectors/com.postrippl/postrippl/badges/score.svg)](https://glama.ai/mcp/connectors/com.postrippl/postrippl)
 
@@ -24,9 +24,9 @@ Then run `/mcp`, pick `plugin:postrippl:postrippl` and sign in. Try:
 - "Post ./screenshots/launch.png to Instagram with a caption about the new calendar."
 - "Plan a week of LinkedIn posts about our spring menu, one a day at 8am."
 
-## Cursor
+## Grok Build
 
-Install **Postrippl** from the Cursor Marketplace (Customize in the sidebar, then Plugins). Sign in when Cursor asks to connect the `postrippl` MCP server. Run the skill with `/schedule`, or just ask.
+Grok Build is the new name of Cursor. Install **Postrippl** from the Grok Build Marketplace (Customize in the sidebar, then Plugins). Sign in when Grok Build asks to connect the `postrippl` MCP server. Run the skill with `/schedule`, or just ask.
 
 ## Rakazo and Kimi
 
@@ -35,7 +35,7 @@ Install **Postrippl** from the Cursor Marketplace (Customize in the sidebar, the
 
 ## Without the plugin
 
-Any MCP client can connect to `https://postrippl.com/api/mcp` directly. Setup guides: [Claude Code](https://postrippl.com/guides/claude-code), [Cursor](https://postrippl.com/guides/cursor), [Claude](https://postrippl.com/guides/claude), [ChatGPT](https://postrippl.com/guides/chatgpt).
+Any MCP client can connect to `https://postrippl.com/api/mcp` directly. Setup guides: [Claude Code](https://postrippl.com/guides/claude-code), [Grok Build](https://postrippl.com/guides/grok-build), [Claude](https://postrippl.com/guides/claude), [ChatGPT](https://postrippl.com/guides/chatgpt).
 
 ## Data and privacy
 
@@ -48,8 +48,8 @@ Any MCP client can connect to `https://postrippl.com/api/mcp` directly. Setup gu
 | Path | What it is |
 |---|---|
 | `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` | Claude Code manifest and marketplace |
-| `.cursor-plugin/plugin.json` | Cursor manifest |
-| `.mcp.json` / `mcp.json` | The MCP server, for Claude Code / Cursor |
+| `.cursor-plugin/plugin.json` | Grok Build manifest (the marketplace still reads this folder name) |
+| `.mcp.json` / `mcp.json` | The MCP server, for Claude Code / Grok Build |
 | `skills/` | The `schedule` skill |
 
 ## License
