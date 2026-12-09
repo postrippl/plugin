@@ -35,7 +35,7 @@ Grok Build is the new name of Cursor. Install **Postrippl** from the Grok Build 
 
 ## OpenClaw
 
-Install the skill from ClawHub with `clawhub install postrippl`, or copy [`clawhub/postrippl`](clawhub/postrippl) into your skills folder. Then add the MCP server and sign in:
+Copy [`clawhub/postrippl`](clawhub/postrippl) into your OpenClaw skills folder, or install it from ClawHub once it is listed there. Then add the MCP server and sign in:
 
 ```
 openclaw mcp set postrippl '{"url":"https://postrippl.com/api/mcp","transport":"streamable-http","auth":"oauth"}'
