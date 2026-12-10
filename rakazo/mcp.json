@@ -1,9 +1,0 @@
-{
-  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
-  "mcpServers": {
-    "postrippl": {
-      "type": "streamable-http",
-      "url": "https://postrippl.com/api/mcp"
-    }
-  }
-}

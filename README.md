@@ -1,56 +1,31 @@
-# Postrippl for Claude Code and Grok Build
+# Postrippl
 
-[![Postrippl MCP connector](https://glama.ai/mcp/connectors/com.postrippl/postrippl/badges/score.svg)](https://glama.ai/mcp/connectors/com.postrippl/postrippl)
-
-Schedule and publish social media posts from your agent. [Postrippl](https://postrippl.com) posts to Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky and Discord.
+Schedule and publish social media posts from Claude. [Postrippl](https://postrippl.com) posts to Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky and Discord.
 
 This plugin adds:
 
-- **The Postrippl MCP server** (`https://postrippl.com/api/mcp`). You sign in with your Postrippl account in the browser. There is no API key to copy.
-- **A `schedule` skill**: how to check your accounts and limits, write a caption per platform, attach local images and videos, and schedule, publish or draft.
+- **The Postrippl connection** to `https://postrippl.com/api/mcp`. You sign in with your Postrippl account in the browser the first time Claude uses it. There is nothing to copy or paste.
+- **A `schedule` skill** that teaches Claude how to check your connected accounts and plan limits, write a caption that fits each platform, attach images and videos from your computer, and schedule, publish or save posts as drafts.
 
-You need a Postrippl account with at least one connected social account.
+You need a Postrippl account with at least one connected social account. Connect accounts at [postrippl.com](https://postrippl.com).
 
-## Claude Code
-
-```
-/plugin marketplace add postrippl/plugin
-/plugin install postrippl@postrippl
-```
-
-Then run `/mcp`, pick `plugin:postrippl:postrippl` and sign in. Try:
+## What you can ask
 
 - "Schedule this for tomorrow at 9am on X and LinkedIn: ..."
-- "Post ./screenshots/launch.png to Instagram with a caption about the new calendar."
+- "Post the launch screenshot to Instagram with a caption about the new calendar."
 - "Plan a week of LinkedIn posts about our spring menu, one a day at 8am."
 
-## Grok Build
-
-Grok Build is the new name of Cursor. Install **Postrippl** from the Grok Build Marketplace (Customize in the sidebar, then Plugins). Sign in when Grok Build asks to connect the `postrippl` MCP server. Run the skill with `/schedule`, or just ask.
-
-## Rakazo and Kimi
-
-- **Rakazo**: the plugin files are in [`rakazo/`](rakazo). Add it from the Rakazo plugin marketplace, or add `https://postrippl.com/api/mcp` as an MCP server under Integrations and choose **Sign in**.
-- **Kimi Code**: `kimi.plugin.json` at the repository root installs the MCP server and the `schedule` skill.
-
-## Without the plugin
-
-Any MCP client can connect to `https://postrippl.com/api/mcp` directly. Setup guides: [Claude Code](https://postrippl.com/guides/claude-code), [Grok Build](https://postrippl.com/guides/grok-build), [Claude](https://postrippl.com/guides/claude), [ChatGPT](https://postrippl.com/guides/chatgpt).
+Claude shows you the text, accounts, media and time before anything is posted, and asks you to confirm.
 
 ## Data and privacy
 
-- The MCP server at `postrippl.com` receives what you ask Claude to post: captions, times, the accounts to post to, and media links. It also returns your connected accounts (platform, username, profile link) and your posts.
-- When you attach a file from your computer, the `schedule` skill uploads it with an HTTP PUT to a short-lived signed URL that Postrippl returns. That URL points to Postrippl's media storage on Cloudflare R2, not to postrippl.com itself. Files never attached to a post are deleted after 24 hours.
-- Posts and media are kept while your Postrippl account is open. See the [privacy policy](https://postrippl.com/privacy-policy).
+- Postrippl receives what you ask Claude to post: captions, times, the accounts to post to, and media links. It returns your connected accounts (platform, username, profile link) and your posts.
+- When you attach a file from your computer, Claude uploads it with an HTTP PUT to a short-lived signed address that Postrippl returns. That address points to Postrippl's media storage on Cloudflare R2. Files never attached to a post are deleted after 24 hours.
+- Nothing else is downloaded or run. Posts and media are kept while your Postrippl account is open. See the [privacy policy](https://postrippl.com/privacy-policy) and [terms](https://postrippl.com/tos).
 
-## Files
+## Support
 
-| Path | What it is |
-|---|---|
-| `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` | Claude Code manifest and marketplace |
-| `.cursor-plugin/plugin.json` | Grok Build manifest (the marketplace still reads this folder name) |
-| `.mcp.json` / `mcp.json` | The MCP server, for Claude Code / Grok Build |
-| `skills/` | The `schedule` skill |
+Guide: [Postrippl for Claude](https://postrippl.com/guides/claude). Questions: [support@postrippl.com](mailto:support@postrippl.com).
 
 ## License
 
