@@ -1,7 +1,7 @@
 {
   "name": "postrippl",
   "displayName": "Postrippl",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Schedule and publish social media posts to Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky and Discord from your agent. Connects the Postrippl MCP server (OAuth sign-in, no API key) and adds a skill for writing and scheduling posts per platform.",
   "author": {
     "name": "Postrippl",

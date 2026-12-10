@@ -33,15 +33,6 @@ Grok Build is the new name of Cursor. Install **Postrippl** from the Grok Build 
 - **Rakazo**: the plugin files are in [`rakazo/`](rakazo). Add it from the Rakazo plugin marketplace, or add `https://postrippl.com/api/mcp` as an MCP server under Integrations and choose **Sign in**.
 - **Kimi Code**: `kimi.plugin.json` at the repository root installs the MCP server and the `schedule` skill.
 
-## OpenClaw
-
-Install the skill from [ClawHub](https://clawhub.ai/kokonutd/postrippl) with `clawhub install postrippl`. Then add the MCP server and sign in:
-
-```
-openclaw mcp set postrippl '{"url":"https://postrippl.com/api/mcp","transport":"streamable-http","auth":"oauth"}'
-openclaw mcp login postrippl
-```
-
 ## Without the plugin
 
 Any MCP client can connect to `https://postrippl.com/api/mcp` directly. Setup guides: [Claude Code](https://postrippl.com/guides/claude-code), [Grok Build](https://postrippl.com/guides/grok-build), [Claude](https://postrippl.com/guides/claude), [ChatGPT](https://postrippl.com/guides/chatgpt).
