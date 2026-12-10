@@ -1,7 +1,7 @@
 {
   "name": "postrippl",
   "displayName": "Postrippl",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Schedule and publish social media posts to Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky and Discord from Claude. Connects Postrippl with a browser sign-in and adds a skill for writing and scheduling posts per platform.",
   "author": {
     "name": "Postrippl",
@@ -18,13 +18,17 @@
   "keywords": [
     "social-media",
     "scheduler",
-    "mcp",
+    "content-calendar",
+    "marketing",
     "instagram",
     "tiktok",
-    "x",
     "linkedin",
+    "x",
     "youtube",
+    "facebook",
+    "threads",
     "bluesky",
-    "threads"
+    "pinterest",
+    "discord"
   ]
 }
