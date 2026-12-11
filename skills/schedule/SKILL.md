@@ -15,7 +15,7 @@ The first call opens a browser sign-in. If the Postrippl tools are not available
 
 1. `list_social_accounts`: the `id` of each account is what `accountIds` takes. If the list is empty, ask the user to connect one on the Accounts page in Postrippl, and stop.
 2. `get_scheduling_limits`: checks the plan and how many posts each platform can still take around the target time. Call it before posting.
-3. `create_post` for one post (to one or several accounts), or `create_bulk_posts` for a series (up to 20, all scheduled, all or nothing). Pass a `batchKey` to `create_bulk_posts` so a retry never duplicates the batch.
+3. `create_post` for one post (to one or several accounts), or `create_bulk_posts` for a series (up to 20, all scheduled, all or nothing). Pass a `batchKey` to `create_bulk_posts` so a retry never duplicates the batch. For a series, follow the `plan-week` skill.
 4. `get_post` or `list_posts` to check what happened. `delete_post` removes a post; it does not delete one that is already live on the network.
 
 ## Before you post
