@@ -56,4 +56,4 @@ A post takes up to 4 images, or 1 video. Never mix them.
 
 - A limit error: read `get_scheduling_limits` again and suggest another time or fewer accounts.
 - No plan: ask the user to choose a plan on the Pricing page in Postrippl.
-- A post shows `failed`: `get_post` gives the reason per platform. Reconnecting the account on the Accounts page in Postrippl fixes most sign-in errors.
+- A post shows `failed`: follow the `fix-failed` skill. `get_post` gives the reason per platform. Reconnecting the account on the Accounts page in Postrippl fixes most sign-in errors.
