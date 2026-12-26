@@ -1,7 +1,7 @@
 {
   "name": "postrippl",
   "displayName": "Postrippl",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Schedule and publish social media posts to Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky and Discord from Claude. Connects Postrippl with a browser sign-in and adds skills for writing posts per platform, planning a week of posts, and getting started.",
   "author": {
     "name": "Postrippl",

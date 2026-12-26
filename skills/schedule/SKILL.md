@@ -1,6 +1,6 @@
 ---
 name: schedule
-description: Schedule, publish or draft social media posts with Postrippl (Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky, Discord). Use when the user wants to post, schedule, plan or draft content for social media, attach local images or videos to a post, or check, list or delete posts they scheduled.
+description: Schedule, publish or draft social media posts with Postrippl (Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky, Discord). Use when the user wants to post, schedule, plan or draft content for social media, attach local images or videos to a post, or check, list, edit, move or delete posts they scheduled.
 ---
 
 # Scheduling posts with Postrippl
@@ -17,10 +17,11 @@ The first call opens a browser sign-in. If the Postrippl tools are not available
 2. `get_scheduling_limits`: checks the plan and how many posts each platform can still take around the target time. Call it before posting.
 3. `create_post` for one post (to one or several accounts), or `create_bulk_posts` for a series (up to 20, all scheduled, all or nothing). Pass a `batchKey` to `create_bulk_posts` so a retry never duplicates the batch. For a series, follow the `plan-week` skill.
 4. `get_post` or `list_posts` to check what happened. `delete_post` removes a post; it does not delete one that is already live on the network.
+5. `update_post` to move or rewrite a post that hasn't gone out yet: send only what changes. `mediaUrls` is the full new list, so include the files to keep. An account with its own caption keeps it unless `platformCaptions` changes it. Don't delete a post and create it again to change it.
 
 ## Before you post
 
-- Show the user the exact text, accounts, media and time, and get a yes. Posting is public and can't be taken back. If they haven't said when, ask, or offer a draft (`isDraft: true`).
+- Show the user the exact text, accounts, media and time, and get a yes. Do the same before changing a post. Posting is public and can't be taken back. If they haven't said when, ask, or offer a draft (`isDraft: true`).
 - Times are ISO 8601 with an offset, in the user's timezone unless they say otherwise: `2026-05-04T09:00:00+02:00`. Use `postNow: true` only when they ask to post right away.
 - Some connections are drafts only. If a result says the post was saved as a draft, tell the user they schedule it in Postrippl.
 
@@ -46,6 +47,7 @@ Write a caption that fits each platform rather than one text everywhere. Put the
 A post takes up to 4 images, or 1 video. Never mix them.
 
 - **Public URL:** pass it in `mediaUrls`.
+- **A file attached in the chat:** if you have the `attach_files` tool, call it with that file, then pass the `mediaUrl` it returns.
 - **Local file** (anything on the user's disk):
   1. Get each file's size in bytes and MIME type (`image/jpeg`, `image/png`, `video/mp4`, ...).
   2. Call `request_media_upload` with a `files` list giving each file's name, type and size.
@@ -55,5 +57,5 @@ A post takes up to 4 images, or 1 video. Never mix them.
 ## When something fails
 
 - A limit error: read `get_scheduling_limits` again and suggest another time or fewer accounts.
-- No plan: ask the user to choose a plan on the Pricing page in Postrippl.
+- No plan: the tool's answer says what is missing. Pass that on, and stop.
 - A post shows `failed`: `get_post` gives the reason per platform. Reconnecting the account on the Accounts page in Postrippl fixes most sign-in errors.
