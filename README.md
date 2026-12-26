@@ -6,7 +6,7 @@ This plugin adds:
 
 - **The Postrippl connection** to `https://postrippl.com/api/mcp`. You sign in with your Postrippl account in the browser the first time Claude uses it. There is nothing to copy or paste.
 - **Three skills**:
-  - `schedule` teaches Claude how to check your connected accounts and plan limits, write a caption that fits each platform, attach images and videos from your computer, and schedule, publish or save posts as drafts.
+  - `schedule` teaches Claude how to check your connected accounts and plan limits, write a caption that fits each platform, attach images and videos from your computer, and schedule, publish or save posts as drafts. It also moves or rewrites posts that haven't gone out yet.
   - `plan-week` turns a topic or brief into a series of posts, shows you the plan as a table, and schedules it in one go once you agree.
   - `get-started` checks which accounts you have connected and helps you write a first post.
 
@@ -17,6 +17,7 @@ You need a Postrippl account with at least one connected social account. Connect
 - "Schedule this for tomorrow at 9am on X and LinkedIn: ..."
 - "Post the launch screenshot to Instagram with a caption about the new calendar."
 - "Plan a week of LinkedIn posts about our spring menu, one a day at 8am."
+- "Move tomorrow's LinkedIn post to Friday at 10am."
 
 Claude shows you the text, accounts, media and time before anything is posted, and asks you to confirm.
 

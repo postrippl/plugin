@@ -14,7 +14,7 @@ This skill turns a topic or a brief into a schedule of posts and books it in Pos
 3. **Show the plan as a table** before creating anything: date and time, account(s), the caption for each platform, and any media. Make each post stand on its own, and vary the openings so the series doesn't repeat itself.
 4. **Revise** until the user says yes. Change only what they asked to change.
 5. **Book it** with one `create_bulk_posts` call of up to 20 posts. Every post needs a future `scheduledFor`; the batch is created in full or not at all. Set a `batchKey` (up to 64 characters, for example the topic plus the first date) so a retry never creates the batch twice. For more than 20 posts, split them into batches with their own keys and say so.
-6. **Confirm** from the result: how many posts were scheduled, the first and last date, and that each can be edited or cancelled in Postrippl or with `delete_post`.
+6. **Confirm** from the result: how many posts were scheduled, the first and last date, and that each can be edited or cancelled in Postrippl, or with `update_post` and `delete_post`.
 
 ## Drafts instead of a schedule
 
