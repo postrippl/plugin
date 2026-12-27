@@ -7,7 +7,10 @@ Schedule and publish social media posts from your agent. [Postrippl](https://pos
 This plugin adds:
 
 - **The Postrippl MCP server** (`https://postrippl.com/api/mcp`). You sign in with your Postrippl account in the browser. There is no API key to copy.
-- **A `schedule` skill**: how to check your accounts and limits, write a caption per platform, attach local images and videos, and schedule, publish or draft.
+- **Three skills**:
+  - `schedule`: check your accounts and limits, write a caption per platform, attach local images and videos, and schedule, publish, draft, move or rewrite posts.
+  - `plan-week`: turn a topic or brief into a series of posts, agree on the plan, then schedule it in one go.
+  - `get-started`: check which accounts are connected and write a first post.
 
 You need a Postrippl account with at least one connected social account.
 
@@ -32,7 +35,7 @@ Grok Build is the new name of Cursor. Install **Postrippl** from the Grok Build 
 
 - **Hermes Agent**: the plugin is in [`hermes/`](hermes). Run `hermes plugins install postrippl/plugin/hermes --enable`, then `hermes mcp login postrippl` to sign in.
 - **Rakazo**: the plugin files are in [`rakazo/`](rakazo). Add it from the Rakazo plugin marketplace, or add `https://postrippl.com/api/mcp` as an MCP server under Integrations and choose **Sign in**.
-- **Kimi Code**: `kimi.plugin.json` at the repository root installs the MCP server and the `schedule` skill.
+- **Kimi Code**: `kimi.plugin.json` at the repository root installs the MCP server and the skills.
 
 ## Without the plugin
 
@@ -40,7 +43,7 @@ Any MCP client can connect to `https://postrippl.com/api/mcp` directly. Setup gu
 
 ## Data and privacy
 
-- The MCP server at `postrippl.com` receives what you ask Claude to post: captions, times, the accounts to post to, and media links. It also returns your connected accounts (platform, username, profile link) and your posts.
+- The MCP server at `postrippl.com` receives what you ask your agent to post: captions, times, the accounts to post to, and media links. It also returns your connected accounts (platform, username, profile link) and your posts.
 - When you attach a file from your computer, the `schedule` skill uploads it with an HTTP PUT to a short-lived signed URL that Postrippl returns. That URL points to Postrippl's media storage on Cloudflare R2, not to postrippl.com itself. Files never attached to a post are deleted after 24 hours.
 - Posts and media are kept while your Postrippl account is open. See the [privacy policy](https://postrippl.com/privacy-policy).
 
@@ -51,7 +54,8 @@ Any MCP client can connect to `https://postrippl.com/api/mcp` directly. Setup gu
 | `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` | Claude Code manifest and marketplace |
 | `.cursor-plugin/plugin.json` | Grok Build manifest (the marketplace still reads this folder name) |
 | `.mcp.json` / `mcp.json` | The MCP server, for Claude Code / Grok Build |
-| `skills/` | The `schedule` skill |
+| `skills/` | The three skills |
+| `hermes/` | The Hermes Agent plugin, with its own copy of the skills |
 
 ## License
 
