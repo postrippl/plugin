@@ -28,8 +28,9 @@ Then run `/mcp`, pick `plugin:postrippl:postrippl` and sign in. Try:
 
 Grok Build is the new name of Cursor. Install **Postrippl** from the Grok Build Marketplace (Customize in the sidebar, then Plugins). Sign in when Grok Build asks to connect the `postrippl` MCP server. Run the skill with `/schedule`, or just ask.
 
-## Rakazo and Kimi
+## Hermes, Rakazo and Kimi
 
+- **Hermes Agent**: the plugin is in [`hermes/`](hermes). Run `hermes plugins install postrippl/plugin/hermes --enable`, then `hermes mcp login postrippl` to sign in.
 - **Rakazo**: the plugin files are in [`rakazo/`](rakazo). Add it from the Rakazo plugin marketplace, or add `https://postrippl.com/api/mcp` as an MCP server under Integrations and choose **Sign in**.
 - **Kimi Code**: `kimi.plugin.json` at the repository root installs the MCP server and the `schedule` skill.
 
