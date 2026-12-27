@@ -55,6 +55,7 @@ Any MCP client can connect to `https://postrippl.com/api/mcp` directly. Setup gu
 | `.cursor-plugin/plugin.json` | Grok Build manifest (the marketplace still reads this folder name) |
 | `.mcp.json` / `mcp.json` | The MCP server, for Claude Code / Grok Build |
 | `skills/` | The three skills |
+| `.antigravity-plugin/`, `mcp_config.json`, `assets/logo.png` | Google Antigravity manifest, MCP server and logo |
 | `hermes/` | The Hermes Agent plugin, with its own copy of the skills |
 
 ## License

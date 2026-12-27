@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "postrippl": {
+      "serverUrl": "https://postrippl.com/api/mcp"
+    }
+  }
+}

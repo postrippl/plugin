@@ -1,0 +1,36 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "postrippl",
+  "displayName": "Postrippl",
+  "version": "1.0.10",
+  "description": "Schedule and publish social media posts to Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky and Discord by asking your agent.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Schedule this for tomorrow at 9am on X and LinkedIn",
+    "Plan a week of LinkedIn posts about our spring menu, one a day at 8am",
+    "Which of my scheduled posts go out this week?"
+  ],
+  "author": {
+    "name": "Postrippl",
+    "url": "https://postrippl.com"
+  },
+  "homepage": "https://postrippl.com/mcp",
+  "repository": "https://github.com/postrippl/plugin",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "scheduler",
+    "content-calendar",
+    "marketing",
+    "instagram",
+    "tiktok",
+    "linkedin",
+    "x",
+    "youtube",
+    "facebook",
+    "threads",
+    "bluesky",
+    "pinterest",
+    "discord"
+  ]
+}
