@@ -9,7 +9,7 @@ hermes plugins install postrippl/plugin/hermes --enable
 hermes mcp login postrippl
 ```
 
-The second command opens Postrippl in your browser, where you sign in and approve access. There is no API key to copy.
+You need Hermes 1.0.0 or newer. The second command opens Postrippl in your browser, where you sign in and approve access. There is no API key to copy.
 
 You need a Postrippl account with a plan and at least one connected social account.
 
