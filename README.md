@@ -18,6 +18,8 @@ You need a Postrippl account with at least one connected social account. Connect
 - "Post the launch screenshot to Instagram with a caption about the new calendar."
 - "Plan a week of LinkedIn posts about our spring menu, one a day at 8am."
 - "Move tomorrow's LinkedIn post to Friday at 10am."
+- "Turn these notes into a thread for X and Bluesky."
+- "The TikTok post failed. Try it again."
 
 Claude shows you the text, accounts, media and time before anything is posted, and asks you to confirm.
 
