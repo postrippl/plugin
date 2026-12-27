@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "postrippl",
+  "version": "1.0.0",
+  "description": "Schedule and publish social media posts to Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky and Discord from Hermes. Connects the hosted Postrippl MCP server (browser sign-in, no API key) and adds three skills.",
+  "author": {
+    "name": "Postrippl",
+    "email": "support@postrippl.com",
+    "url": "https://postrippl.com"
+  },
+  "homepage": "https://postrippl.com/guides/hermes-agent",
+  "repository": "https://github.com/postrippl/plugin",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduler", "mcp", "instagram", "tiktok", "x", "linkedin", "youtube", "bluesky", "threads"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "postrippl": { "trust": "untrusted" }
+      }
+    }
+  }
+}
