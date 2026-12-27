@@ -4,9 +4,23 @@ Schedule and publish social media posts by asking your agent. [Postrippl](https:
 
 [![Postrippl MCP connector](https://glama.ai/mcp/connectors/com.postrippl/postrippl/badges/score.svg)](https://glama.ai/mcp/connectors/com.postrippl/postrippl)
 
-[Install](#install) · [What you can ask](#what-you-can-ask) · [What it can post](#what-it-can-post) · [Tools](#tools-and-skills) · [Privacy](#data-and-privacy)
+[What you can ask](#what-you-can-ask) · [Install](#install) · [What it can post](#what-it-can-post) · [Tools](#tools-and-skills) · [Privacy](#data-and-privacy)
 
 <img src="https://postrippl.com/email/ask-your-agent.jpg" alt="Three food photos attached to a Claude chat with the message: Post these on Friday at 8" width="840">
+
+## What you can ask
+
+- "Schedule this for tomorrow at 9am on X and LinkedIn: ..."
+- "Post ./screenshots/launch.png to Instagram with a caption about the new calendar."
+- "Plan a week of LinkedIn posts about our spring menu, one a day at 8am."
+- "Turn this changelog into a thread for X and Bluesky."
+- "Share this photo as an Instagram Story tonight at 6."
+- "Move tomorrow's LinkedIn post to Friday at 10am."
+- "The TikTok post failed. Try it again."
+
+In Claude and ChatGPT, the answer is a card with the post, its time and its accounts:
+
+<img src="https://postrippl.com/directory/claude/01-schedule-post.png" alt="A card in the chat: a coffee shop's post with two photos, scheduled for Friday at 9:00 AM on Instagram, X, Threads, Facebook and Bluesky" width="688">
 
 ## Install
 
@@ -82,20 +96,6 @@ agy plugin install https://github.com/postrippl/plugin
 ```
 
 Then open `/plugin` in `agy` to sign in. For the app, follow the [guide](https://postrippl.com/guides/antigravity?utm_source=github).
-
-## What you can ask
-
-- "Schedule this for tomorrow at 9am on X and LinkedIn: ..."
-- "Post ./screenshots/launch.png to Instagram with a caption about the new calendar."
-- "Plan a week of LinkedIn posts about our spring menu, one a day at 8am."
-- "Turn this changelog into a thread for X and Bluesky."
-- "Share this photo as an Instagram Story tonight at 6."
-- "Move tomorrow's LinkedIn post to Friday at 10am."
-- "The TikTok post failed. Try it again."
-
-In Claude and ChatGPT, the answer is a card with the post, its time and its accounts:
-
-<img src="https://postrippl.com/directory/claude/01-schedule-post.png" alt="A card in the chat: a coffee shop's post with two photos, scheduled for Friday at 9:00 AM on Instagram, X, Threads, Facebook and Bluesky" width="688">
 
 ## What it can post
 
