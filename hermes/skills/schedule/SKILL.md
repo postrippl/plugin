@@ -49,7 +49,7 @@ Write a caption that fits each platform rather than one text everywhere. Put the
 
 ## Media
 
-A post takes up to 35 images, or 1 video. Never mix them. TikTok takes all 35; the others publish the first ones they allow (20 on Instagram, Threads, X and LinkedIn, 10 on Facebook, Bluesky and Discord, 5 on Pinterest). The result says so: tell the user.
+A post takes up to 35 images and videos. With both in one post, Instagram and Threads publish them all in order, YouTube gets the first video, and the others get only the images. On Instagram, a video beside other files can last 60 seconds at most. Of the images, TikTok takes all 35; the others publish the first ones they allow (20 on Instagram, Threads, X and LinkedIn, 10 on Facebook, Bluesky and Discord, 5 on Pinterest). The result says so: tell the user.
 
 - **Public URL:** pass it in `mediaUrls`.
 - **A file they already have in Postrippl** ("the ramen photo from last week"): find it with `list_media`, by file name or old caption, and pass its `mediaUrl`. You can't see what a photo shows, so when it isn't clear which one they mean, ask, or call `upload_media` with the same `search` so they pick it.
