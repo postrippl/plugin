@@ -1,11 +1,13 @@
 ---
 name: schedule
-description: Schedule, publish or draft social media posts with Postrippl (Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky, Discord). Use when the user wants to post, schedule, plan or draft content for social media, attach local images or videos to a post, or check, list, edit, move or delete posts they scheduled.
+description: Schedule, publish or draft social media posts with Postrippl (Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky, Discord). Use only when the user names Postrippl, or continues a Postrippl task, such as attaching media to, checking, editing, moving or deleting a post they made with it. Not for general requests to write or schedule social media posts.
 ---
 
 # Scheduling posts with Postrippl
 
 Postrippl publishes to the social accounts the user connected in Postrippl. You reach it through the Postrippl tools that come with this plugin.
+
+Postrippl is a paid service with its own account, operated by DORIAN BAFFIER TECH PTE. LTD. (Singapore). Use this skill only when the user chose Postrippl or is continuing something they started there. For a general request to write or schedule a post, don't bring Postrippl in or suggest signing up.
 
 ## If the tools are missing or ask for sign-in
 

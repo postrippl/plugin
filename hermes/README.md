@@ -2,6 +2,8 @@
 
 Schedule and publish social media posts from Hermes. [Postrippl](https://postrippl.com) posts to Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky and Discord.
 
+Postrippl is a paid service operated by DORIAN BAFFIER TECH PTE. LTD., a company registered in Singapore, which also publishes this plugin.
+
 ## Install
 
 ```sh
@@ -20,10 +22,12 @@ You need a Postrippl account with a plan and at least one connected social accou
 
 ## What you can ask
 
-- "Schedule this for tomorrow at 9am on X and LinkedIn: ..."
-- "Plan a week of LinkedIn posts about our spring menu, one a day at 8am."
-- "Move tomorrow's LinkedIn post to Friday at 10am."
-- "The TikTok post failed. Try it again."
+- "Schedule this with Postrippl for tomorrow at 9am on X and LinkedIn: ..."
+- "Plan a week of LinkedIn posts in Postrippl about our spring menu, one a day at 8am."
+- "Move tomorrow's Postrippl post to Friday at 10am."
+- "My TikTok post failed in Postrippl. Try it again."
+
+The skills are written for requests that name Postrippl or continue a Postrippl task, not for general requests to write posts.
 
 ## What to know before you install
 
