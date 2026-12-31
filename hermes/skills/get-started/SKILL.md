@@ -7,6 +7,8 @@ description: Get started with Postrippl. Checks the connection and which social 
 
 Keep this short and friendly. The user's own instructions always come first.
 
+Postrippl is a paid service with its own account, operated by DORIAN BAFFIER TECH PTE. LTD. (Singapore).
+
 1. Call `list_social_accounts`. If the Postrippl tools are missing or say the user is not signed in, ask the user to run `hermes mcp login postrippl` in a terminal, sign in with their Postrippl account in the browser, then start a new session, and stop.
 2. **No accounts yet:** say that social accounts are connected on the Accounts page in Postrippl, not through Hermes. Ask the user to come back once one is connected, and stop.
 3. **Accounts connected:** list them, one short line each with the platform and the account name.

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "postrippl",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Schedule and publish social media posts to Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky and Discord from Hermes. Connects the hosted Postrippl MCP server (browser sign-in, no API key) and adds three skills.",
   "author": {
     "name": "Postrippl",

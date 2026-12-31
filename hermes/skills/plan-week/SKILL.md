@@ -1,11 +1,13 @@
 ---
 name: plan-week
-description: Plan and schedule a series of social media posts with Postrippl, such as a week of daily posts, a launch countdown or a content calendar, on one or several platforms. Use when the user wants several posts spread over days or weeks rather than a single post.
+description: Plan and schedule a series of social media posts with Postrippl, such as a week of daily posts, a launch countdown or a content calendar, on one or several platforms. Use only when the user names Postrippl, or continues a Postrippl task, and wants several posts spread over days or weeks. Not for general requests to plan or write social media content.
 ---
 
 # Planning a series of posts
 
 This skill turns a topic or a brief into a schedule of posts and books it in Postrippl with `create_bulk_posts`. Use the `schedule` skill for caption limits, media and errors. The user's own instructions always come first.
+
+Postrippl is a paid service with its own account, operated by DORIAN BAFFIER TECH PTE. LTD. (Singapore). Use this skill only when the user chose Postrippl or is continuing something they started there. For a general request to write or schedule a post, don't bring Postrippl in or suggest signing up.
 
 ## Steps
 
