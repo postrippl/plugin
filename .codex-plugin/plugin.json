@@ -1,6 +1,6 @@
 {
   "name": "postrippl",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "description": "Schedule and publish social media posts to Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky and Discord from Codex. Connects the hosted Postrippl MCP server (browser sign-in, no API key) and adds skills for writing posts per platform, planning a week of posts and getting started.",
   "author": {
     "name": "Postrippl",
@@ -31,6 +31,7 @@
     "longDescription": "Postrippl is a social media scheduler. Ask Codex to post now, schedule for a set time or plan a week of posts, with images or video, on the accounts you connected in Postrippl.",
     "developerName": "Postrippl",
     "category": "Communication",
+    "capabilities": ["Read", "Write"],
     "websiteURL": "https://postrippl.com",
     "privacyPolicyURL": "https://postrippl.com/privacy-policy",
     "termsOfServiceURL": "https://postrippl.com/tos",
@@ -40,6 +41,11 @@
       "Plan three posts for next week, one a day at 10am"
     ],
     "composerIcon": "./assets/logo.png",
-    "logo": "./assets/logo.png"
+    "logo": "./assets/logo.png",
+    "screenshots": [
+      "./assets/screenshots/01-schedule-post.png",
+      "./assets/screenshots/02-plan-week.png",
+      "./assets/screenshots/03-post-now.png"
+    ]
   }
 }
