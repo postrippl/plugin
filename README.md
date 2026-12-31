@@ -112,7 +112,7 @@ Then open `/plugin` in `agy` to sign in. For the app, follow the [guide](https:/
 | Bluesky | Text, photos, video, threads, first comment | 10 |
 | Discord | Messages with photos or a video, in the channel you choose | 10 |
 
-A post takes photos or one video, not both. When a post has more photos than a platform allows, that platform gets the first ones.
+A post can have photos and videos together: Instagram and Threads publish them all, YouTube gets the first video, and the other platforms get only the photos. When a post has more photos than a platform allows, that platform gets the first ones.
 
 Your agent can also:
 
