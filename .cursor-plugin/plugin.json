@@ -1,6 +1,6 @@
 {
   "name": "postrippl",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "description": "Schedule and publish social media posts to Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky and Discord from Grok Build. Connects the Postrippl MCP server (OAuth sign-in, no API key) and adds skills for writing posts per platform, planning a week of posts and getting started.",
   "author": {
     "name": "Postrippl",
@@ -9,6 +9,7 @@
   "homepage": "https://postrippl.com/guides/grok-build",
   "repository": "https://github.com/postrippl/plugin",
   "license": "MIT",
+  "logo": "assets/logo.png",
   "keywords": [
     "social-media",
     "scheduler",
