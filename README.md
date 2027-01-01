@@ -105,7 +105,7 @@ Then open `/plugin` in `agy` to sign in. For the app, follow the [guide](https:/
 | TikTok | Videos and photo carousels, or send to your TikTok drafts | 35 |
 | X | Text, photos, video, threads, first comment | 20 |
 | YouTube | Shorts | Video only |
-| LinkedIn | Text, photos, video, first comment (personal profile) | 20 |
+| LinkedIn | Text, photos, video, PDF carousels, first comment (personal profile) | 20 |
 | Facebook | Text, photos, video (Pages) | 10 |
 | Threads | Text, photos, video | 20 |
 | Pinterest | Image, carousel and video Pins, on the board you choose (Business account) | 5 |

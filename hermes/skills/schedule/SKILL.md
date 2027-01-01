@@ -40,7 +40,7 @@ Write a caption that fits each platform rather than one text everywhere. Put the
 | Discord | 2,000 | Plain text, Markdown works. |
 | Instagram | 2,200 | Needs an image or video. Hashtags at the end. `instagramStory: true` posts it as a Story: one image, or a video up to 60 seconds. |
 | TikTok | 2,200 | Needs a video, or images (sent as a photo carousel), and `tiktokPrivacy`: ask the user who can see it, never pick for them. Comments, Duet and Stitch are off unless they want them (`tiktokComments`, `tiktokDuet`, `tiktokStitch`). Or `tiktokDrafts: true` to send it to their TikTok drafts. |
-| LinkedIn | 3,000 | First two lines carry it; line breaks help. |
+| LinkedIn | 3,000 | First two lines carry it; line breaks help. Takes a PDF, shown as pages to swipe. |
 | YouTube | 5,000 | Needs a video. The first line becomes the title (100 characters max). Public unless `youtubeVisibility` says `unlisted` or `private`. |
 | Facebook | 63,206 | |
 
@@ -53,6 +53,7 @@ Write a caption that fits each platform rather than one text everywhere. Put the
 
 A post takes up to 35 images and videos. With both in one post, Instagram and Threads publish them all in order, YouTube gets the first video, and the others get only the images. On Instagram, a video beside other files can last 60 seconds at most. Of the images, TikTok takes all 35; the others publish the first ones they allow (20 on Instagram, Threads, X and LinkedIn, 10 on Facebook, Bluesky and Discord, 5 on Pinterest). The result says so: tell the user.
 
+- **PDF carousel on LinkedIn:** put one PDF alone in `mediaUrls`, up to 100 MB and 300 pages, with a short `pdfTitle` (58 characters max). LinkedIn shows its pages to swipe; the other platforms get the first ones as photos, and YouTube can't take it. Use it when the user has a PDF or slides saved as one.
 - **Public URL:** pass it in `mediaUrls`.
 - **A file they already have in Postrippl** ("the ramen photo from last week"): find it with `list_media`, by file name or old caption, and pass its `mediaUrl`. You can't see what a photo shows, so when it isn't clear which one they mean, ask, or call `upload_media` with the same `search` so they pick it.
 - **A file attached in the chat:** if you have the `attach_files` tool, call it with that file, then pass the `mediaUrl` it returns.
